@@ -24,16 +24,6 @@ This Code Pattern we will guide you through how to use R4ML, a scalable R packag
 
 ## Overview
 
-In this Code Pattern we will use R4ML, a scalable R package, running on IBM Watson Studio to perform various Machine Learning exercises. For those users who are unfamiliar with Watson Studio, it is an interactive, collaborative, cloud-based environment where data scientists, developers, and others interested in data science can use tools (e.g., RStudio, Jupyter Notebooks, Spark, etc.) to collaborate, share, and gather insight from their data.
-
-When the reader has completed this Code Pattern, they will understand how to:
-
-* Use [Jupyter Notebooks](http://jupyter.org/) to load, visualize, and analyze data.
-* Run Notebooks in [IBM Watson Studio](https://dataplatform.ibm.com).
-* Leverage [R4ML](https://github.com/SparkTC/r4ml) to conduct data preparation and exploratory analysis with big data.
-
-The Intended audience for this Code Pattern is data scientists who wish to perform scalable feature engineering and data exploration.
-
 In this Code Pattern we will use R4ML, a scalable R package, running on IBM Watson Studio to perform various Machine Learning exercises. R4ML provides various out-of-the-box tools, and a preprocessing utility for doing feature engineering. It also provides utilities to sample data and do exploratory analysis. This specific Code Pattern will provide an end-to-end example to demonstrate the ease and power of R4ML in implementing data preprocessing and data exploration. 
 
 This Code Pattern will walk the user through the following conceptual steps:
