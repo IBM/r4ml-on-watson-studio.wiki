@@ -57,7 +57,7 @@ This Code Pattern will walk the user through the following conceptual steps:
 
 ## Blog
 
-COMING SOON!
+https://aloknsingh.wordpress.com/2018/06/13/big-data-preparation-and-exploration-using-r4ml-a-scalable-ml-framework/
 
 ## Links
 
